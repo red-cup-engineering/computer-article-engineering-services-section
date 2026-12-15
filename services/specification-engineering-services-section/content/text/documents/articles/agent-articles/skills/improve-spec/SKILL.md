@@ -1,6 +1,7 @@
 ---
 name: improve-spec
 description: Improves or writes the spec file for a single concept X by locating existing context and classifying whether to write, update, review, or defer. Use when a specific concept needs its spec written or updated.
+skill-closure-kind: procedure
 ---
 
 # improve-spec

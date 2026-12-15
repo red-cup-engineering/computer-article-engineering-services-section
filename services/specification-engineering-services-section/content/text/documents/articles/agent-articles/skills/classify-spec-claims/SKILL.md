@@ -1,6 +1,7 @@
 ---
 name: classify-spec-claims
 description: Produces a judgment on which mathematical properties of a node govern its interface (MUST/CANNOT) versus its internals (CAN) by checking each property against the node's Rel() arrows. Use when building spec claims for a node with interface arrows in the system diagram.
+skill-closure-kind: derivation
 ---
 
 # classify-spec-claims

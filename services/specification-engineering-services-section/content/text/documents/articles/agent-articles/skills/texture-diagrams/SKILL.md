@@ -1,6 +1,7 @@
 ---
 name: texture-diagrams
 description: Advances one vague node in the system diagram by either updating its math node attributes or adding a deeper system diagram level; called by texture-specs. Use when a node is too vague to spec because it lacks carrier, ops, axioms, or must-NOT attributes.
+skill-closure-kind: procedure
 ---
 
 # texture-diagrams

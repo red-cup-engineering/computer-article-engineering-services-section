@@ -1,6 +1,7 @@
 ---
 name: update-spec-file
 description: Updates an existing spec file by merging new claim sets into its MUST, CANNOT, and Pending sections without duplicating entries. Use when new math results need to be reflected in an already-written spec.
+skill-closure-kind: procedure
 ---
 
 # update-spec-file

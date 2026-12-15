@@ -1,6 +1,7 @@
 ---
 name: update-system-node
 description: Rewrites a node's Container or Component call in relational-machine-c4-diagram.md with updated technology label and description drawn from its math counterpart. Use when a system diagram node lacks the attributes needed to spec it.
+skill-closure-kind: process
 ---
 
 # update-system-node

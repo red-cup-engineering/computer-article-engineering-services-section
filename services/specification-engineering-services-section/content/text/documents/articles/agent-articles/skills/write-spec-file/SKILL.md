@@ -1,6 +1,7 @@
 ---
 name: write-spec-file
 description: Writes a new spec file for a node given its math unit ids and four claim lists (MUST, CANNOT, CAN, PENDING). Use when a concept has enough mathematical grounding and a non-empty MUST list to warrant a new spec file.
+skill-closure-kind: process
 ---
 
 # write-spec-file

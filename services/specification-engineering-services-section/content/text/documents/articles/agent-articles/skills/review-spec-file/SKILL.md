@@ -1,6 +1,7 @@
 ---
 name: review-spec-file
 description: Produces findings on a spec file's structure and citation quality against the requirements of spec/specs.md; does not edit without user confirmation. Use when a spec file exists with no math unit backing and needs structural review.
+skill-closure-kind: derivation
 ---
 
 # review-spec-file
