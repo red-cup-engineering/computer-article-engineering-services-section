@@ -1,14 +1,15 @@
 ---
 name: update-math-node
-description: Adds missing attributes (carrier, order, ops, axioms, must-NOT) to a node in relational-machine-math-diagram.md from its math unit files. Use when a math node is missing attributes needed before a spec can be written for it.
+description: "Add missing sets, order relations, operations, axioms, and exclusions to a diagram node using its math files. Use when a math node is missing attributes needed before a spec can be written for it."
 skill-closure-kind: process
 ---
 
-# update-math-node
+# Add missing sets, order relations, operations, axioms, and exclusions to a diagram node using its math files
 
-domain:
+## Inputs
+
 - `node_name` — name of the node in `spec/relational-machine-math-diagram.md`
-- `unit_files` — path(s) to the math unit file(s) for this node
+- `unit_files` — paths to the files that define the math for this node
 
 ---
 

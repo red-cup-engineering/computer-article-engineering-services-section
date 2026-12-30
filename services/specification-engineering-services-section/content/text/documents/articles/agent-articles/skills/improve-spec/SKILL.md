@@ -1,15 +1,19 @@
 ---
 name: improve-spec
-description: Improves or writes the spec file for a single concept X by locating existing context and classifying whether to write, update, review, or defer. Use when a specific concept needs its spec written or updated.
+description: "Write or revise the specification for one concept at a time. Use when a specific concept needs its spec written or updated."
 skill-closure-kind: procedure
 ---
 
-# improve-spec
+# Write or revise the specification for one concept at a time
 
-domain: `X` — the concept whose spec to improve or write, or `"texture-c4-diagram"`
+## Inputs
+
+`X` — the concept whose spec to improve or write, or `"texture-c4-diagram"`
 to advance the C4 diagram
 
-codomain: the spec file written or updated; or updated diagram files; or a halt
+## Result
+
+the spec file written or updated; or updated diagram files; or a halt
 with a reason if no action is possible
 
 ---

@@ -1,16 +1,17 @@
 ---
 name: integrate-cross-domain-concept
-description: Integrates a concept from an external domain into the semiotic-endeavor specification, abstracting it from domain-specific framing into endeavor vocabulary. Use when asked to integrate a concept from an external domain into the semiotic-endeavor specification, abstracting it from domain-specific framing into endeavor vocabulary.
+description: "Bring a concept from another field into the model. Identify which parts of the original meaning carry over."
 ---
 
-Integrate: $ARGUMENTS
+Bring $ARGUMENTS into the model. Start by checking what the concept means in the field it comes from.
 
 ## Instructions
 
 ### 1. Identify the concept and its source
 
-Determine:
-- **What concept**: the specific idea to integrate
+Name the idea and where it comes from.
+
+- **Concept** — the idea you want to add
 - **Source domain**: where it comes from (a discipline, a derivation
   source per decision 0007, a practice tradition)
 - **Source material**: existing content about this concept. Search

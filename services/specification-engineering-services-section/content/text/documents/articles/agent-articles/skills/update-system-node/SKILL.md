@@ -1,14 +1,15 @@
 ---
 name: update-system-node
-description: Rewrites a node's Container or Component call in relational-machine-c4-diagram.md with updated technology label and description drawn from its math counterpart. Use when a system diagram node lacks the attributes needed to spec it.
+description: "Update the Container or Component call for one node in the system diagram. Use when a system diagram node lacks the attributes needed to spec it."
 skill-closure-kind: process
 ---
 
-# update-system-node
+# Update the Container or Component call for one node in the system diagram
 
-domain:
+## Inputs
+
 - `node_name` — name of the node in `spec/relational-machine-c4-diagram.md`
-- `math_counterpart` — name of the corresponding math node
+- `math_counterpart` — the math node that describes the same object
 
 ---
 

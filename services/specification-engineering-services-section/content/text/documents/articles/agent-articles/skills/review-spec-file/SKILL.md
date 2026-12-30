@@ -1,12 +1,14 @@
 ---
 name: review-spec-file
-description: Produces findings on a spec file's structure and citation quality against the requirements of spec/specs.md; does not edit without user confirmation. Use when a spec file exists with no math unit backing and needs structural review.
+description: "Check a specification's structure and follow its citations. Report the problems you find. Use when a spec file exists with no math unit backing and needs structural review."
 skill-closure-kind: derivation
 ---
 
-# review-spec-file
+# Check a specification's structure and follow its citations
 
-Given: `spec_file` — path to an existing spec file with no math unit backing it.
+## Inputs
+
+`spec_file` — path to an existing spec file with no math unit backing it.
 
 1. Read `spec_file` in full.
 

@@ -1,13 +1,17 @@
 ---
 name: texture-specs
-description: Advances all unspecced nodes in the system diagram by iterating through texture-diagrams and write-spec-file until every node has a spec file. Use when asked to drive the full spec-writing pass for the system architecture.
+description: "Work through the system diagram until every node has a specification."
 ---
 
-# texture-specs
+# Work through the system diagram until every node has a specification
 
-domain: none — reads current diagram and spec state autonomously
+## Inputs
 
-codomain: updated `relational-machine-c4-diagram.md` with more nodes marked
+Read the current diagram and specifications. No arguments are required.
+
+## Result
+
+updated `relational-machine-c4-diagram.md` with more nodes marked
 specced, and new spec files written; Messages sent to relevant department INBOXes
 
 ---

@@ -1,12 +1,14 @@
 ---
 name: update-spec-file
-description: Updates an existing spec file by merging new claim sets into its MUST, CANNOT, and Pending sections without duplicating entries. Use when new math results need to be reflected in an already-written spec.
+description: "Merge the revised claims into an existing specification. Use when new math results need to be reflected in an already-written spec."
 skill-closure-kind: procedure
 ---
 
-# update-spec-file
+# Merge the revised claims into an existing specification
 
-Given: `spec_path` — path to an existing spec file; `claim_sets` — output of
+## Inputs
+
+`spec_path` — path to an existing spec file; `claim_sets` — output of
 `build-spec-claims.md`.
 
 1. Read `spec_path` in full. Parse the four sections: MUST, CANNOT, CAN, Pending.

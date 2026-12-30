@@ -1,13 +1,17 @@
 ---
 name: spec-compliance-check
-description: 'Checks all spec/*.md files with a defines: frontmatter field for violations of their stated MUST and CANNOT constraints; Returns violations[] for the spec department''s AgentLoop compliance step. Use when asked to check all spec/*.md files with a defines: frontmatter field for violations of their stated MUST and CANNOT constraints.'
+description: "Check each specification with a defines field against the format rules."
 ---
 
-# spec-compliance-check
+# Check each specification with a defines field against the format rules
 
-domain: `department` — the string `"spec"` (this skill is spec-specific)
+## Inputs
 
-codomain: `violations[]` — list of violation descriptions, each naming the offending file,
+`department` — the string `"spec"` (this skill is spec-specific)
+
+## Result
+
+`violations[]` — list of violation descriptions, each naming the offending file,
 the governing spec, and the constraint broken; empty if all governed files comply.
 
 ---
@@ -44,7 +48,7 @@ apply the rules below to the files it governs.
 - Body MUST include a termination condition.
 
 **`defines: Specs`** → governs all `spec/*.md` files.
-- Each MUST have `id:` and `description:` frontmatter fields.
+- Each MUST have `id:` and `description:` fields in the front matter.
 - Each MUST be organized by topic sections.
 - Each MUST use RFC 2119 keywords inline (MUST, SHOULD, MAY, MUST NOT, etc.).
 

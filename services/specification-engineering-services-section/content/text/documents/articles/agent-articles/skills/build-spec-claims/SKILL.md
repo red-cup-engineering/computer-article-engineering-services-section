@@ -1,12 +1,14 @@
 ---
 name: build-spec-claims
-description: Builds four claim lists (MUST, CANNOT, CAN, PENDING) from a math context by classifying established claims, ruled-out statements, and open gaps. Use when preparing for writing or updating any spec file that has math unit backing.
+description: "Sort a concept's claims into MUST, CANNOT, CAN, and PENDING lists. Use when preparing for writing or updating any spec file that has math unit backing."
 ---
 
-# build-spec-claims
-*Process — no branching. Execute each line.*
+# Sort a concept's claims into MUST, CANNOT, CAN, and PENDING lists
+Run every step in order.
 
-Given: `math_context` — output of `find-math-context.md`.
+## Inputs
+
+`math_context` — output of `find-math-context.md`.
 
 1. For each item in `math_context.established_claims`:
    - If kind is Axiom or Theorem or Lemma or Corollary: add to `must_list`

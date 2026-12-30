@@ -1,14 +1,18 @@
 ---
 name: texture-diagrams
-description: Advances one vague node in the system diagram by either updating its math node attributes or adding a deeper system diagram level; called by texture-specs. Use when a node is too vague to spec because it lacks carrier, ops, axioms, or must-NOT attributes.
+description: "Choose one unclear node in the system diagram and supply the missing details. Use when a node is too vague to spec because it lacks carrier, ops, axioms, or must-NOT attributes."
 skill-closure-kind: procedure
 ---
 
-# texture-diagrams
+# Choose one unclear node in the system diagram and supply the missing details
 
-domain: `target_node` — name of a node in the C4 diagram that is too vague to spec
+## Inputs
 
-codomain: updated `relational-machine-math-diagram.md` or `relational-machine-c4-diagram.md`
+`target_node` — name of a node in the C4 diagram that is too vague to spec
+
+## Result
+
+updated `relational-machine-math-diagram.md` or `relational-machine-c4-diagram.md`
 with the node advanced one step toward being specced
 
 ---

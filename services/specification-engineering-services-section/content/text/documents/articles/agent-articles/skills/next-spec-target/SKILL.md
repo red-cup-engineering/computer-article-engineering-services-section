@@ -1,13 +1,17 @@
 ---
 name: next-spec-target
-description: 'Derives the most-needed unspecced concept by applying four ranked rules: missing link targets, incomplete frontmatter, math units without specs, and finally the C4 diagram as the fallback job; Returns a target id or ''texture-c4-diagram''. Use when asked to derive the most-needed unspecced concept by applying four ranked rules: missing link targets, incomplete frontmatter, math units without specs, and finally the C4 diagram as the fallback job.'
+description: "Apply the priority rules to choose which missing specification to write next."
 ---
 
-# next-spec-target
+# Apply the priority rules to choose which missing specification to write next
 
-domain: `excluded` — optional list of ids to skip (default empty)
+## Inputs
 
-codomain: `target` — a kebab-case id of the concept most in need of a spec,
+`excluded` — optional list of ids to skip (default empty)
+
+## Result
+
+`target` — a kebab-case id of the concept most in need of a spec,
 or `"texture-c4-diagram"` when all concepts are specced
 
 ---
@@ -26,7 +30,7 @@ Before applying any rule: remove all ids in `excluded` from consideration.
    with the highest count as `target`. Tie-break: alphabetical.
 
 2. **Frontmatter-incomplete rule.** Scan all `spec/*.md` files for missing
-   required frontmatter fields (`id`, `description`). If any exist: output the
+   required fields in the front matter (`id`, `description`). If any exist: output the
    first such file's id as `target`.
 
 3. **Math-without-spec rule.** Collect all `id:` values from `math/*.md`

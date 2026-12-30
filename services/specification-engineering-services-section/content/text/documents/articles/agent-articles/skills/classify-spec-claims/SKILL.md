@@ -1,12 +1,14 @@
 ---
 name: classify-spec-claims
-description: Produces a judgment on which mathematical properties of a node govern its interface (MUST/CANNOT) versus its internals (CAN) by checking each property against the node's Rel() arrows. Use when building spec claims for a node with interface arrows in the system diagram.
+description: "Check which mathematical properties apply to a concept and explain each decision. Use when building spec claims for a node with interface arrows in the system diagram."
 skill-closure-kind: derivation
 ---
 
-# classify-spec-claims
+# Check which mathematical properties apply to a concept and explain each decision
 
-Given: target node name, math unit file path(s), target node's `Rel()` lines from `relational-machine-c4.md`.
+## Inputs
+
+target node name, math unit file path(s), target node's `Rel()` lines from `relational-machine-c4.md`.
 
 Produces: four claim lists (MUST, CANNOT, CAN, PENDING) — a judgment about which mathematical properties govern the node's interface and which are internal implementation details.
 
@@ -15,7 +17,7 @@ Inference rules:
 - A property governs what **leaves** the interface arrows (is required of output) → MUST
 - A property, if violated, would break what crosses the boundary → CANNOT
 - A property is internal to the math object — not observable at the interface arrows → CAN
-- A property's id appears as an open gap in `math/PLANS.md` → PENDING; use the gap name
+- A property's id appears as an open gap in `math/PLANS.md` → PENDING. Use the gap name
 
 ---
 

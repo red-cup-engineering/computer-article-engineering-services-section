@@ -1,9 +1,9 @@
 ---
 name: make-semiotic-specification
-description: Creates a new semiotic specification per semiotic-specification-specification. Use when asked to create a new semiotic specification per semiotic-specification-specification.
+description: "Write a semiotic specification using the project's rules and existing examples."
 ---
 
-Create a semiotic specification: $ARGUMENTS
+Write a semiotic specification for $ARGUMENTS.
 
 ## What this skill does
 
