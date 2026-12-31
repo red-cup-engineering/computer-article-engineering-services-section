@@ -17,8 +17,8 @@ skill-closure-kind: process
 2. Read the math unit file(s).
 3. For each attribute below that is missing from the node, copy the answer from
    the math unit and add it as an attribute line:
-   - `carrier:` — the explicit set or family of sets
-     (e.g. `M(Sigma,I)`, `H_t for each t`, `Fix(sigma) intersect Fix(Delta)`)
+   - `carrier:` —
+     the explicit set or family of sets (e.g. `M(Sigma,I)`, `H_t for each t`, `Fix(sigma) intersect Fix(Delta)`)
    - `order:` — the partial order relation stated as `x leq y iff [condition]`
    - `ops:` — each operation listed as `name: domain to codomain`
    - `axioms:` — each required equation or inequality on a separate line

@@ -22,10 +22,8 @@ apply the rules below to the files it governs.
 ## Governing rules by `defines:` value
 
 **`defines: Skills`** → governs all `*.md` files under `skills/` and `spec/skills/`.
-- Each file MUST have `skill-closure-kind` frontmatter with a value in
-  `{process, procedure, derivation, inquiry}`.
-- No file MAY have a standalone `*Type*` line in the body (single source of truth
-  is `skill-closure-kind` frontmatter).
+- Each file MUST have `skill-closure-kind` frontmatter with a value in `{process, procedure, derivation, inquiry}`.
+- No file MAY have a standalone `*Type*` line in the body (single source of truth is `skill-closure-kind` frontmatter).
 
 **`defines: Name`** → governs all skill and spec filenames in the repo.
 - Each filename MUST be kebab-case.
@@ -52,8 +50,8 @@ apply the rules below to the files it governs.
 - Each MUST be organized by topic sections.
 - Each MUST use RFC 2119 keywords inline (MUST, SHOULD, MAY, MUST NOT, etc.).
 
-**Other specs** → find files that link to `spec/{id}.md`; check that they do not
-contradict the spec's MUST/CANNOT claims.
+**Other specs** → find files that link to `spec/{id}.md`;
+check that they do not contradict the spec's MUST/CANNOT claims.
 
 ---
 

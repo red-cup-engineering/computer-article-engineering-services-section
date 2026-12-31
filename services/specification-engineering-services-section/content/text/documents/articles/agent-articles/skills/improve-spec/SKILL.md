@@ -35,18 +35,21 @@ IF `X` is `"texture-c4-diagram"`:
 
    IF `spec_file` is null AND `context.math_context.primary` is non-null:
    → Run `spec/skills/build-spec-claims.md` with `context.math_context`.
-     Output: `claim_sets`.
+     Output:
+     `claim_sets`.
    → IF `claim_sets.must_list` is empty:
-       Run `spec/skills/append-ideas-entry.md` with X and
-       `context.math_context.open_gaps`. Halt.
+       Run `spec/skills/append-ideas-entry.md` with X and `context.math_context.open_gaps`.
+       Halt.
    → ELSE:
-       Run `spec/skills/write-spec-file.md` with X and `claim_sets`. Halt.
+       Run `spec/skills/write-spec-file.md` with X and `claim_sets`.
+       Halt.
 
    IF `spec_file` exists AND `context.math_context.primary` is null:
    → Run derivation: `spec/skills/review-spec-file.md` with `spec_file`. Halt.
 
    IF `spec_file` exists AND `context.math_context.primary` is non-null:
    → Run `spec/skills/build-spec-claims.md` with `context.math_context`.
-     Output: `claim_sets`.
-   → Run `spec/skills/update-spec-file.md` with `spec_file` and
-     `claim_sets`. Halt.
+     Output:
+     `claim_sets`.
+   → Run `spec/skills/update-spec-file.md` with `spec_file` and `claim_sets`.
+   Halt.

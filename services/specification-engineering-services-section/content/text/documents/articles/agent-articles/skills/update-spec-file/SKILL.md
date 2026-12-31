@@ -8,8 +8,10 @@ skill-closure-kind: procedure
 
 ## Inputs
 
-`spec_path` — path to an existing spec file; `claim_sets` — output of
-`build-spec-claims.md`.
+`spec_path` —
+path to an existing spec file;
+`claim_sets` —
+output of `build-spec-claims.md`.
 
 1. Read `spec_path` in full. Parse the four sections: MUST, CANNOT, CAN, Pending.
 
@@ -25,8 +27,8 @@ skill-closure-kind: procedure
 
 4. For each item in `claim_sets.pending_list`:
    - If an item with the same blocking_item is already in Pending: skip.
-   - If an item with the same blocking_item is already in MUST or CANNOT: skip
-     (it has been resolved).
+   - If an item with the same blocking_item is already in MUST or CANNOT:
+     skip (it has been resolved).
    - Otherwise: add to Pending.
 
 5. If Pending is now empty, write `(none)` as the section body.

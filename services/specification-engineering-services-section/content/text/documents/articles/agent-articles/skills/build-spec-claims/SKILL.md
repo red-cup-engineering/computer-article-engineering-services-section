@@ -22,9 +22,9 @@ Run every step in order.
 3. For each item in `math_context.open_gaps`:
    - Add to `pending_list` as: "[one-sentence statement] — blocked by: [blocking_item]"
 
-4. Set `can_list` to empty. (The math/ source of truth does not assert permission;
-   CAN items are added by the caller if the user explicitly identifies open degrees
-   of freedom.)
+4. Set `can_list` to empty.
+   (The math/ source of truth does not assert permission;
+   CAN items are added by the caller if the user explicitly identifies open degrees of freedom.)
 
 5. Output:
    - `must_list`

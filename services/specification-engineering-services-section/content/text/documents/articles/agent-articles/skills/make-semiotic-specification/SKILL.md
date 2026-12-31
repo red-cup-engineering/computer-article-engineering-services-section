@@ -12,8 +12,7 @@ Creates a new semiotic specification by:
 2. Adding semiotic-specific frontmatter and requirements
 3. Registering the spec in the semiotic endeavor infrastructure
 
-This skill wraps make-specification (the general scaffold) and adds
-the semiotic layer defined by semiotic-specification-specification.
+This skill wraps make-specification (the general scaffold) and adds the semiotic layer defined by semiotic-specification-specification.
 
 ## Instructions
 
@@ -33,29 +32,26 @@ python technology/specifications/specification-specification/scripts/scaffold-sp
   SPEC_ID --category CATEGORY
 ```
 
-This creates the general specification template with A.1-A.10 TODO
-markers per specification-specification.
+This creates the general specification template with A.1-A.10 TODO markers per specification-specification.
 
 ### 3. Add semiotic requirements
 
-Open the scaffolded `index.md` and add semiotic-specific content
-per semiotic-specification-specification:
+Open the scaffolded `index.md` and add semiotic-specific content per semiotic-specification-specification:
 
 **Frontmatter**: add these fields (per semiotic-specification-specification §1):
 - `requires` MUST include paths to specifications this one depends on,
-  including `../semiotic-specification/index.md` and
-  `../semiotic-specification-specification/index.md`
+  including `../semiotic-specification/index.md` and `../semiotic-specification-specification/index.md`
 - `part-of: technology/specifications`
 - Tags SHOULD include `SemioticSpecification`
 
-**Opening paragraph**: note that this is a semiotic specification
-and reference both specification-specification and
-semiotic-specification-specification for conformance.
+**Opening paragraph**:
+note that this is a semiotic specification
+and reference both specification-specification and semiotic-specification-specification for conformance.
 
 **Naming convention** (per semiotic-specification-specification §4):
-use the naming convention: term (the thing) → semiotic-term (the
-convention) → semiotic-term-specification (the conformance
-requirements). The spec-id MUST match the directory name.
+use the naming convention:
+term (the thing) → semiotic-term (the convention) → semiotic-term-specification (the conformance requirements).
+The spec-id MUST match the directory name.
 
 **Normative language**: use MUST/SHOULD/MAY per semiotic-specification §2.
 
@@ -67,22 +63,22 @@ If source material paths were provided, read each file. Extract:
 - Normative constraints already in use
 - Terms that need glossary entries
 
-Do NOT copy source material into the spec. The spec defines normative
-rules; source material provides context for what those rules should be.
+Do NOT copy source material into the spec.
+The spec defines normative rules;
+source material provides context for what those rules should be.
 
 ### 5. Fill the specification
 
 Replace each TODO section following the guidance in make-specification
 §4, with these semiotic additions:
 
-**Relationship to other specs**: MUST list semiotic-specification,
-semiotic-specification-specification, and
-specification-specification as requirements.
+**Relationship to other specs**:
+MUST list semiotic-specification,
+semiotic-specification-specification, and specification-specification as requirements.
 
 ### 6. Validate
 
-Check against both specification-specification A.1-A.10 AND
-semiotic-specification-specification §1-§5:
+Check against both specification-specification A.1-A.10 AND semiotic-specification-specification §1-§5:
 - [ ] A.1: Frontmatter has spec-id, version, stability
 - [ ] A.3: Error semantics defined
 - [ ] A.4: Conformance matrix present
@@ -101,10 +97,8 @@ Update these files to register the new semiotic spec:
    `technology/specifications/agential-semioverse-repository/conceptual-dependency-map.md`:
    add a node and edges.
 
-2. **Semiotic-endeavor specified aspects** at
-   `technology/specifications/semiotic-endeavor/index.md`:
-   add a row to the specified aspects table (if the spec defines an
-   endeavor aspect) or remove from candidates table.
+2. **Semiotic-endeavor specified aspects** at `technology/specifications/semiotic-endeavor/index.md`:
+   add a row to the specified aspects table (if the spec defines an endeavor aspect) or remove from candidates table.
 
 3. **Plan 0033** at
    `technology/specifications/agential-semioverse-repository/plans/0033-semiotic-specification-family.md`:

@@ -14,9 +14,9 @@ Name the idea and where it comes from.
 - **Concept** — the idea you want to add
 - **Source domain**: where it comes from (a discipline, a derivation
   source per decision 0007, a practice tradition)
-- **Source material**: existing content about this concept. Search
-  `content/` for the concept name, related terms, and the source
-  domain.
+- **Source material**:
+  existing content about this concept.
+  Search `content/` for the concept name, related terms, and the source domain.
 
 ### 2. Understand the concept in its source context
 
@@ -25,23 +25,23 @@ Read the source material. Identify:
 - What vocabulary it uses (domain-specific terms)
 - What problem it solves in its original context
 
-Do NOT skip this step. Understanding the source context prevents
-shallow integration that loses the concept's substance.
+Do NOT skip this step.
+Understanding the source context prevents shallow integration that loses the concept's substance.
 
 ### 3. Abstract to endeavor vocabulary
 
-Rewrite the concept's core contribution using semiotic-endeavor
-vocabulary. The question is: **what does this concept tell us about
-how endeavors work?**
+Rewrite the concept's core contribution using semiotic-endeavor vocabulary.
+The question is:
+**what does this concept tell us about how endeavors work?**
 
 Mapping strategy:
 - Source-specific terms → endeavor equivalents
 - Source-specific constraints → endeavor constraints
 - Source-specific examples → endeavor examples (or omit if none fit)
 
-The abstraction must preserve the concept's force — what it rules
-out, what it requires, what it makes possible. A good integration
-adds something the endeavor spec didn't say before.
+The abstraction must preserve the concept's force —
+what it rules out, what it requires, what it makes possible.
+A good integration adds something the endeavor spec didn't say before.
 
 ### 4. Determine where it fits in the spec
 
@@ -55,8 +55,7 @@ Find the section where the concept belongs. Common targets:
 - Temporality (§7): if the concept describes process or time structure
 - Closure conditions (§8): if the concept describes completion
 
-If no section fits, the concept may need a new section or may belong
-as a standalone text rather than a spec addition.
+If no section fits, the concept may need a new section or may belong as a standalone text rather than a spec addition.
 
 ### 5. Write the integration
 
@@ -81,13 +80,14 @@ For each new term introduced by the integration:
 
 ### 7. Update tracking texts
 
-- **Cross-domain derivation text**: add the integration to the
-  "What has been integrated" section. If no derivation text exists
-  for this source domain, run `/write-derivation-text` first.
-- **Gap analysis**: if a gap analysis exists, mark the relevant gap
-  as ADDRESSED. Add new gaps revealed by the integration.
-- **Spec version**: bump the spec's patch version if the integration
-  adds a subsection.
+- **Cross-domain derivation text**:
+  add the integration to the "What has been integrated" section.
+  If no derivation text exists for this source domain, run `/write-derivation-text` first.
+- **Gap analysis**:
+  if a gap analysis exists, mark the relevant gap as ADDRESSED.
+  Add new gaps revealed by the integration.
+- **Spec version**:
+  bump the spec's patch version if the integration adds a subsection.
 
 ### 8. Report
 

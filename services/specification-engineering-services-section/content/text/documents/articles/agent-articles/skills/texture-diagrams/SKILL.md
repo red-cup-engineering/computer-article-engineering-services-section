@@ -12,8 +12,7 @@ skill-closure-kind: procedure
 
 ## Result
 
-updated `relational-machine-math-diagram.md` or `relational-machine-c4-diagram.md`
-with the node advanced one step toward being specced
+updated `relational-machine-math-diagram.md` or `relational-machine-c4-diagram.md` with the node advanced one step toward being specced
 
 ---
 
@@ -27,8 +26,7 @@ with the node advanced one step toward being specced
      → the C4 diagram needs a new level of detail → go to step 4.
 
 3. **Advance math node.**
-   - Find the math unit files for `target_node` (search `math/` by the node's
-     correspondence table entry).
+   - Find the math unit files for `target_node` (search `math/` by the node's correspondence table entry).
    - Run `spec/skills/update-math-node.md` with: `target_node`, math unit file path(s).
    - Run `spec/skills/sync-correspondence-table.md` with: `target_node`, `"math"`.
    - Halt.
@@ -36,10 +34,9 @@ with the node advanced one step toward being specced
 4. **Advance system diagram.**
    - The C4 diagram needs to go one level deeper (Context → Container, or
      Container → Component).
-   - Identify the container/component that is least specific (missing technology
-     label, receives, produces, or must-NOT).
-   - Run `spec/skills/update-system-node.md` with: that node's name, its math
-     counterpart name.
+   - Identify the container/component that is least specific (missing technology label, receives, produces, or must-NOT).
+   - Run `spec/skills/update-system-node.md` with:
+     that node's name, its math counterpart name.
    - Run `spec/skills/sync-correspondence-table.md` with: that node's name,
      `"system"`.
    - Halt.
